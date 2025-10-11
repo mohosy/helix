@@ -1,0 +1,63 @@
+:root {
+  --bg: #040913;
+  --panel: #0f1a2f;
+  --line: #3d5f8d;
+  --text: #eaf3ff;
+  --muted: #9db8dc;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  color: var(--text);
+  font-family: "Outfit", "Segoe UI", Tahoma, sans-serif;
+  background:
+    radial-gradient(circle at 12% 10%, #234470 0, transparent 34%),
+    radial-gradient(circle at 86% 18%, #48245b 0, transparent 32%),
+    var(--bg);
+}
+
+.shell {
+  width: min(96vw, 1320px);
+  margin: 1rem auto;
+  border: 1px solid #446791;
+  border-radius: 16px;
+  background: linear-gradient(180deg, #182843, #121f33);
+  padding: 1rem;
+}
+
+h1 { margin: 0; }
+
+p {
+  margin: 0.35rem 0 0.9rem;
+  color: var(--muted);
+}
+
+.controls {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(10.5rem, 1fr));
+  gap: 0.55rem;
+  margin-bottom: 0.75rem;
+}
+
+label {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.22rem 0.4rem;
+  font-size: 0.85rem;
+}
+
+input[type="range"] {
+  grid-column: 1 / -1;
+  width: 100%;
+  accent-color: #67f0c4;
+}
+
+canvas {
+  width: 100%;
+  height: auto;
+  border: 1px solid #4d739f;
+  border-radius: 12px;
+  background: #0a1423;
+}
